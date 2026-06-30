@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CRCE Finance Club — Learn. Invest. Build.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="light" data-journey="none">
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Animated Background -->
+<div class="bg-canvas" id="bgCanvas" aria-hidden="true"></div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="logo-mark">CF</span>
+      <span class="logo-text">CRCE Finance Club</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#features">Events</a></li>
+      <li><a href="#timeline">Team</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="toggle-track">
+          <span class="toggle-thumb">
+            <svg class="icon-sun" width="12" height="12" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="icon-moon" width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+        </span>
+      </button>
+      <button class="btn btn-primary nav-cta">Join</button>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb" id="breadcrumb">
+  <span class="crumb-item">Home</span>
+  <span class="crumb-sep">›</span>
+  <span class="crumb-item">Choose Journey</span>
+  <span class="crumb-sep crumb-extra" id="crumbSep">›</span>
+  <span class="crumb-item crumb-extra" id="crumbCurrent"></span>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-icons" id="heroIcons" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="eyebrow">CRCE Presents</p>
+    <h1 class="hero-title">CRCE <span class="grad-text">Finance</span> Club</h1>
+    <p class="hero-subtitle">Learn Finance. Build Trading Bots. Invest Smarter.</p>
+    <p class="hero-tagline">Learn. Invest. Build.</p>
+    <div class="hero-actions">
+      <button class="btn btn-primary btn-large ripple" id="heroCta">Join Finance Club</button>
+      <a href="#journey" class="btn btn-ghost btn-large">Explore Journeys ↓</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</header>
+
+<!-- JOURNEY SELECTION -->
+<section class="journey-section" id="journey">
+
+  <div class="journey-select" id="journeySelect">
+    <h2 class="section-title">Choose Your Financial Journey</h2>
+    <p class="section-subtitle">Two paths. One club. Pick where you start — switch anytime.</p>
+
+    <div class="journey-cards">
+      <article class="journey-card card-beginner" id="cardBeginner" tabindex="0" role="button" aria-label="Start Beginner Explorer journey">
+        <div class="card-glow"></div>
+        <div class="card-icon">📘</div>
+        <h3>Beginner Explorer</h3>
+        <p>Learn Finance from Scratch</p>
+        <span class="card-arrow">Start here →</span>
+      </article>
+
+      <article class="journey-card card-advanced" id="cardAdvanced" tabindex="0" role="button" aria-label="Start Quant Developer journey">
+        <div class="card-glow"></div>
+        <div class="card-icon">💻</div>
+        <h3>Quant Developer</h3>
+        <p>Build Trading Bots &amp; Financial Tools</p>
+        <span class="card-arrow">Start here →</span>
+      </article>
+    </div>
+  </div>
+
+  <!-- Switch Journey floating button -->
+  <button class="switch-journey" id="switchJourney">← Switch Journey</button>
+
+  <!-- BEGINNER EXPERIENCE -->
+  <div class="journey-detail journey-beginner" id="journeyBeginner">
+    <div class="loader" id="loaderBeginner"><div class="loader-spinner"></div></div>
+    <div class="detail-inner" id="beginnerInner">
+      <p class="eyebrow eyebrow-beginner">Beginner Explorer</p>
+      <h2 class="detail-title">Your Roadmap to Financial Confidence</h2>
+      <p class="detail-sub">No jargon. No spreadsheets you don't understand. Just a clear path from zero to financially free.</p>
+
+      <ol class="roadmap roadmap-beginner" id="roadmapBeginner">
+        <li class="roadmap-step"><span class="step-icon">🌱</span><div><h4>Introduction to Finance</h4><p>What money actually does, and why it matters to you.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🐷</span><div><h4>Saving Money</h4><p>Build the habit that makes everything else possible.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">📒</span><div><h4>Budgeting</h4><p>Give every rupee a job before the month begins.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🤝</span><div><h4>Mutual Funds</h4><p>Let professionals pool and grow your money for you.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">📈</span><div><h4>Stock Market Basics</h4><p>Understand what you're actually buying, and why.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🧺</span><div><h4>Portfolio Building</h4><p>Spread your bets, manage your risk, sleep well.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🕊️</span><div><h4>Financial Freedom</h4><p>The end goal: money working so you don't have to.</p></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ADVANCED EXPERIENCE -->
+  <div class="journey-detail journey-advanced" id="journeyAdvanced">
+    <div class="loader" id="loaderAdvanced"><div class="loader-spinner"></div></div>
+    <div class="detail-inner" id="advancedInner">
+      <p class="eyebrow eyebrow-advanced">Quant Developer</p>
+      <h2 class="detail-title">Your Path to Building Trading Systems</h2>
+      <p class="detail-sub">Python, data, models, and bots. Ship real strategies, not just theory.</p>
+
+      <ol class="roadmap roadmap-advanced" id="roadmapAdvanced">
+        <li class="roadmap-step"><span class="step-icon">🐍</span><div><h4>Python</h4><p>The language every quant tool in this club runs on.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🔌</span><div><h4>APIs</h4><p>Pull live market data straight into your code.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">📊</span><div><h4>Data Analysis</h4><p>Turn raw ticks into signals worth acting on.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">⚙️</span><div><h4>Algorithmic Trading</h4><p>Encode strategy into rules a machine can execute.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🧠</span><div><h4>Machine Learning</h4><p>Let models find patterns humans tend to miss.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">∑</span><div><h4>Quantitative Finance</h4><p>Price risk and return with real mathematical rigor.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🤖</span><div><h4>Trading Bots</h4><p>Automate the whole loop — from signal to execution.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🏆</span><div><h4>Hackathons</h4><p>Build under pressure, ship something real in 48 hours.</p></div></li>
+        <li class="roadmap-step"><span class="step-icon">🚀</span><div><h4>Live Projects</h4><p>Deploy strategies the club actually tracks and runs.</p></div></li>
+      </ol>
+
+      <!-- Animated dashboard -->
+      <div class="dashboard" id="quantDashboard">
+        <div class="dash-card dash-candles">
+          <h5>Live Candlestick</h5>
+          <svg viewBox="0 0 320 140" class="candle-svg" id="candleSvg"></svg>
+        </div>
+        <div class="dash-card dash-pie">
+          <h5>Sector Split</h5>
+          <svg viewBox="0 0 120 120" class="pie-svg" id="pieSvg"></svg>
+          <ul class="pie-legend" id="pieLegend"></ul>
+        </div>
+        <div class="dash-card dash-alloc">
+          <h5>Portfolio Allocation</h5>
+          <div class="alloc-bars" id="allocBars"></div>
+        </div>
+        <div class="dash-card dash-heatmap">
+          <h5>Strategy Heatmap</h5>
+          <div class="heatmap" id="heatmapGrid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <h2 class="section-title">What You Get</h2>
+  <p class="section-subtitle">Everything a finance club should be — and more.</p>
+
+  <div class="feature-grid">
+    <div class="feature-card"><span class="f-icon">🧪</span><h3>Investment Workshops</h3><p>Hands-on sessions on how real portfolios are built.</p></div>
+    <div class="feature-card"><span class="f-icon">⚔️</span><h3>Trading Competitions</h3><p>Compete with simulated capital, real bragging rights.</p></div>
+    <div class="feature-card"><span class="f-icon">💡</span><h3>Hackathons</h3><p>48 hours, one problem statement, infinite coffee.</p></div>
+    <div class="feature-card"><span class="f-icon">🎤</span><h3>Guest Speakers</h3><p>Founders, traders and analysts from the field.</p></div>
+    <div class="feature-card"><span class="f-icon">🤝</span><h3>Networking</h3><p>Meet the people you'll build your career alongside.</p></div>
+    <div class="feature-card"><span class="f-icon">📁</span><h3>Portfolio Building</h3><p>Walk out with a track record, not just a certificate.</p></div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline-section" id="timeline">
+  <h2 class="section-title">The Club Path</h2>
+  <div class="timeline" id="timelineTrack">
+    <div class="t-line"><div class="t-line-fill" id="timelineFill"></div></div>
+    <div class="t-step" data-step="1"><span class="t-dot"></span><h4>Learn</h4></div>
+    <div class="t-step" data-step="2"><span class="t-dot"></span><h4>Practice</h4></div>
+    <div class="t-step" data-step="3"><span class="t-dot"></span><h4>Build</h4></div>
+    <div class="t-step" data-step="4"><span class="t-dot"></span><h4>Compete</h4></div>
+    <div class="t-step" data-step="5"><span class="t-dot"></span><h4>Lead</h4></div>
+  </div>
+</section>
+
+<!-- COUNTERS -->
+<section class="counters">
+  <div class="counter-item"><span class="counter-num" data-target="25">0</span><span class="counter-plus">+</span><p>Members</p></div>
+  <div class="counter-item"><span class="counter-num" data-target="3">0</span><span class="counter-plus">+</span><p>Events</p></div>
+  <div class="counter-item"><span class="counter-num" data-target="2">0</span><span class="counter-plus">+</span><p>Projects</p></div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">CF</span>
+      <span class="logo-text">CRCE Finance Club</span>
+      <p>Learn. Invest. Build.</p>
+    </div>
+    
+  </div>
+  <p class="footer-copy">© 2026 CRCE Finance Club. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
